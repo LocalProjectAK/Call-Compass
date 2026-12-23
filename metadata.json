@@ -1,0 +1,8 @@
+{
+  "name": "Remix CallCompass",
+  "description": "Offline-first multilingual audio and notes workspace with speaker-labeled transcripts, local Whisper and Qwen2.5 models, cross-library Ask chat, semantic search, rubric scoring, action item tracking, and live speech-to-speech translation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
